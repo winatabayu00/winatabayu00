@@ -1,27 +1,30 @@
+# Hi, I'm Bayu Nur Winata
 
-<p align="center"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/></p>
+English | [Bahasa Indonesia](https://github.com/winatabayu00/winatabayu00/blob/main/README.id.md)
 
-<h2 align="center">hey there, I`m Winata<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h2>
-<p align="center">I am interested in learning programming for more than 3 years. I'm a fullstack developer but prefer it on the backend <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">.</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/winatabayu01/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"></a>
-  <a href="https://www.instagram.com/winata_bayu0/"><img src="https://img.shields.io/badge/Instagram-DD2476?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
+**Fullstack software engineer, backend-leaning, building AI and trading systems.**
+4+ years taking production web and mobile apps from design to deployment. Based in East Java, Indonesia.
 
----
+[Portfolio](https://winatabayu00.github.io/winata-portfolio/) · [CV (PDF)](https://winatabayu00.github.io/winata-portfolio/CV_Bayu_Nur_Winata_ATS.pdf) · [LinkedIn](https://www.linkedin.com/in/winatabayu01/) · [Instagram](https://www.instagram.com/winata_bayu0/)
 
-### 🛠 &nbsp;Languages, Tools, and Framework :
+Open to freelance and full-time roles.
 
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" title="PHP" alt="PHP" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" title="Postman"  alt="Postman" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/visualstudio/visualstudio-plain-wordmark.svg" title="VisualStudio" **alt="VisualStudio" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-plain-wordmark.svg" title="Laravel" alt="Laravel" width="40" height="40"/>&nbsp;
-</p>
+## What I'm building
+
+- **AI engineering**: agent workflows, RAG and developer tools at [Aurevon Technology](https://github.com/Aurevon-Technology).
+- **Trading**: strategy engines, backtesting, risk control and order execution at [minefore](https://github.com/mineforeid).
+- **Finance**: cashflow forecasting and payment integrations.
+- **Education**: multi-tenant school platforms covering academics, billing and report cards.
+
+## Selected work
+
+- **Election quick count**: real-time tabulation with discrepancy checks, tuned for 10,000+ concurrent users.
+- **National health data integration**: a connector sending data from Indonesia's Ministry of Health to the national platform (USAID CHISU).
+- **Enterprise systems**: asset management, HR workflows and document approval with role-based access.
+
+## Stack
+
+- **Backend:** PHP / Laravel, Go, Node.js, Python
+- **Frontend & mobile:** TypeScript, React, Vue, Flutter
+- **Data & infra:** PostgreSQL, MySQL, Redis, Docker, AWS S3
+- **AI:** RAG, LLM systems, agent workflows

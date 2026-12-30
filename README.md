@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/winatabayu00/winatabayu00/main/assets/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/winatabayu00/winatabayu00/main/assets/hero-light.svg" alt="Bayu Nur Winata" width="100%">
+</picture>
+
 # Hi, I'm Bayu Nur Winata
 
 English | [Bahasa Indonesia](https://github.com/winatabayu00/winatabayu00/blob/main/README.id.md)
@@ -24,7 +29,14 @@ Open to freelance and full-time roles.
 
 ## Stack
 
-- **Backend:** PHP / Laravel, Go, Node.js, Python
-- **Frontend & mobile:** TypeScript, React, Vue, Flutter
-- **Data & infra:** PostgreSQL, MySQL, Redis, Docker, AWS S3
-- **AI:** RAG, LLM systems, agent workflows
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/winatabayu00/winatabayu00/main/assets/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/winatabayu00/winatabayu00/main/assets/stack-light.svg" alt="Tech stack" width="100%">
+</picture>
+
+- **Languages:** TypeScript, Python, Go, PHP, Dart, Rust
+- **Backend:** NestJS, Laravel, FastAPI, Go (Gin, chi)
+- **Frontend & mobile:** Next.js, React, Vue, Tailwind CSS, Flutter
+- **Data & messaging:** PostgreSQL, Redis, RabbitMQ, BullMQ, MinIO / S3
+- **AI:** LLM APIs (OpenAI, Anthropic), RAG with pgvector, agent workflows
+- **Tooling:** Docker, Turborepo, Playwright
